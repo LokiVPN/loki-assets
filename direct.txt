@@ -1,0 +1,301 @@
+blocked	geosite-tif.dat	category-ads	domain:1l-hit.mail.ru	direct:whitelist:domain:mail.ru
+blocked	geosite-tif.dat	category-ads	domain:ad.mail.ru	direct:whitelist:domain:mail.ru
+blocked	geosite-tif.dat	category-ads	domain:adfox.yandex.ru	direct:whitelist:domain:yandex.ru
+blocked	geosite-tif.dat	category-ads	domain:adfstat.yandex.ru	direct:whitelist:domain:yandex.ru
+blocked	geosite-tif.dat	category-ads	domain:admetrica.ru	direct:whitelist:domain:admetrica.ru
+blocked	geosite-tif.dat	category-ads	domain:ads-dev.pinterest.com	direct:pinterest:domain:pinterest.com
+blocked	geosite-tif.dat	category-ads	domain:ads-media.wildberries.ru	direct:whitelist:domain:wildberries.ru
+blocked	geosite-tif.dat	category-ads	domain:ads.adfox.ru	direct:whitelist:domain:adfox.ru
+blocked	geosite-tif.dat	category-ads	domain:ads.edadeal.ru	direct:whitelist:domain:edadeal.ru
+blocked	geosite-tif.dat	category-ads	domain:ads.ok.ru	direct:whitelist:domain:ok.ru
+blocked	geosite-tif.dat	category-ads	domain:ads.twitch.tv	direct:twitch:domain:twitch.tv
+blocked	geosite-tif.dat	category-ads	domain:ads.vk.com	direct:whitelist:domain:vk.com
+blocked	geosite-tif.dat	category-ads	domain:ads.x5.ru	direct:whitelist:domain:x5.ru
+blocked	geosite-tif.dat	category-ads	domain:adsdk.yandex.ru	direct:whitelist:domain:yandex.ru
+blocked	geosite-tif.dat	category-ads	domain:adsrv.hh.ru	direct:whitelist:domain:hh.ru
+blocked	geosite-tif.dat	category-ads	domain:advertising.yandex.ru	direct:whitelist:domain:yandex.ru
+blocked	geosite-tif.dat	category-ads	domain:adx-drru.op.dbankcloud.ru	direct:whitelist:domain:dbankcloud.ru
+blocked	geosite-tif.dat	category-ads	domain:alt-ad.mail.ru	direct:whitelist:domain:mail.ru
+blocked	geosite-tif.dat	category-ads	domain:amc.yandex.ru	direct:whitelist:domain:yandex.ru
+blocked	geosite-tif.dat	category-ads	domain:an.mail.ru	direct:whitelist:domain:mail.ru
+blocked	geosite-tif.dat	category-ads	domain:an.yandex.ru	direct:whitelist:domain:yandex.ru
+blocked	geosite-tif.dat	category-ads	domain:analytics.2gis.com	direct:whitelist:domain:2gis.com
+blocked	geosite-tif.dat	category-ads	domain:analytics.developer.riotgames.com	direct:riot:domain:riotgames.com
+blocked	geosite-tif.dat	category-ads	domain:analytics.dns-shop.ru	direct:whitelist:domain:dns-shop.ru
+blocked	geosite-tif.dat	category-ads	domain:analytics.m7g.twitch.tv	direct:twitch:domain:twitch.tv
+blocked	geosite-tif.dat	category-ads	domain:analytics.mobile.yandex.net	direct:whitelist:domain:yandex.net
+blocked	geosite-tif.dat	category-ads	domain:analytics.tele2.ru	direct:whitelist:domain:tele2.ru
+blocked	geosite-tif.dat	category-ads	domain:analytics.ubs.com	direct:category-ru:domain:ubs.com
+blocked	geosite-tif.dat	category-ads	domain:analytics.vk.ru	direct:whitelist:domain:vk.ru
+blocked	geosite-tif.dat	category-ads	domain:analytics.yandex.com.tr	direct:whitelist:domain:yandex.com.tr
+blocked	geosite-tif.dat	category-ads	domain:analytics.yandex.ru	direct:whitelist:domain:yandex.ru
+blocked	geosite-tif.dat	category-ads	domain:analyticstransfer.taxsee.com	direct:whitelist:domain:taxsee.com
+blocked	geosite-tif.dat	category-ads	domain:api-an.tutu.ru	direct:whitelist:domain:tutu.ru
+blocked	geosite-tif.dat	category-ads	domain:appmetrica.yandex.net	direct:whitelist:domain:yandex.net
+blocked	geosite-tif.dat	category-ads	domain:appmetrica.yandex.ru	direct:whitelist:domain:yandex.ru
+blocked	geosite-tif.dat	category-ads	domain:awaps.yandex.net	direct:whitelist:domain:yandex.net
+blocked	geosite-tif.dat	category-ads	domain:awaps.yandex.ru	direct:whitelist:domain:yandex.ru
+blocked	geosite-tif.dat	category-ads	domain:awsync.yandex.ru	direct:whitelist:domain:yandex.ru
+blocked	geosite-tif.dat	category-ads	domain:banner.rbc.ru	direct:whitelist:domain:rbc.ru
+blocked	geosite-tif.dat	category-ads	domain:banners-slb.mobile.yandex.net	direct:whitelist:domain:yandex.net
+blocked	geosite-tif.dat	category-ads	domain:banners.adfox.ru	direct:whitelist:domain:adfox.ru
+blocked	geosite-tif.dat	category-ads	domain:banners.mobile.yandex.net	direct:whitelist:domain:yandex.net
+blocked	geosite-tif.dat	category-ads	domain:bs-metadsp.yandex.ru	direct:whitelist:domain:yandex.ru
+blocked	geosite-tif.dat	category-ads	domain:bs.yandex.ru	direct:whitelist:domain:yandex.ru
+blocked	geosite-tif.dat	category-ads	domain:cnt.rambler.ru	direct:whitelist:domain:rambler.ru
+blocked	geosite-tif.dat	category-ads	domain:collect.ubs.com	direct:category-ru:domain:ubs.com
+blocked	geosite-tif.dat	category-ads	domain:count.rbc.ru	direct:whitelist:domain:rbc.ru
+blocked	geosite-tif.dat	category-ads	domain:counter.rambler.ru	direct:whitelist:domain:rambler.ru
+blocked	geosite-tif.dat	category-ads	domain:countly.yandex.com.tr	direct:whitelist:domain:yandex.com.tr
+blocked	geosite-tif.dat	category-ads	domain:cpa-elements.rambler.ru	direct:whitelist:domain:rambler.ru
+blocked	geosite-tif.dat	category-ads	domain:csp.yandex.net	direct:whitelist:domain:yandex.net
+blocked	geosite-tif.dat	category-ads	domain:ddacn6pr5v0tl.cloudfront.net	direct:twitch:domain:ddacn6pr5v0tl.cloudfront.net
+blocked	geosite-tif.dat	category-ads	domain:dt.dbankcloud.ru	direct:whitelist:domain:dbankcloud.ru
+blocked	geosite-tif.dat	category-ads	domain:easy-monetization.s3.yandex.net	direct:whitelist:domain:yandex.net
+blocked	geosite-tif.dat	category-ads	domain:events-drru.op.dbankcloud.ru	direct:whitelist:domain:dbankcloud.ru
+blocked	geosite-tif.dat	category-ads	domain:fuse.ubs.com	direct:category-ru:domain:ubs.com
+blocked	geosite-tif.dat	category-ads	domain:html5-ads.vk-apps.com	direct:whitelist:domain:vk-apps.com
+blocked	geosite-tif.dat	category-ads	domain:ingest.monium.yandex	direct:whitelist:domain:yandex
+blocked	geosite-tif.dat	category-ads	domain:kraken.rambler.ru	direct:whitelist:domain:rambler.ru
+blocked	geosite-tif.dat	category-ads	domain:log.pinterest.com	direct:pinterest:domain:pinterest.com
+blocked	geosite-tif.dat	category-ads	domain:marketing.trvl.yandex.net	direct:whitelist:domain:yandex.net
+blocked	geosite-tif.dat	category-ads	domain:matomo-new.x5.ru	direct:whitelist:domain:x5.ru
+blocked	geosite-tif.dat	category-ads	domain:matomo.tutu.ru	direct:whitelist:domain:tutu.ru
+blocked	geosite-tif.dat	category-ads	domain:mc.yandex.com	direct:whitelist:domain:yandex.com
+blocked	geosite-tif.dat	category-ads	domain:mc.yandex.com.tr	direct:whitelist:domain:yandex.com.tr
+blocked	geosite-tif.dat	category-ads	domain:mc.yandex.md	direct:whitelist:domain:yandex.md
+blocked	geosite-tif.dat	category-ads	domain:mc.yandex.ru	direct:whitelist:domain:yandex.ru
+blocked	geosite-tif.dat	category-ads	domain:media-advcycle.imgsmail.ru	direct:whitelist:domain:imgsmail.ru
+blocked	geosite-tif.dat	category-ads	domain:media-stat.mail.ru	direct:whitelist:domain:mail.ru
+blocked	geosite-tif.dat	category-ads	domain:mediator.imgsmail.ru	direct:whitelist:domain:imgsmail.ru
+blocked	geosite-tif.dat	category-ads	domain:metr.yandex.com.tr	direct:whitelist:domain:yandex.com.tr
+blocked	geosite-tif.dat	category-ads	domain:metrica.yandex.ru	direct:whitelist:domain:yandex.ru
+blocked	geosite-tif.dat	category-ads	domain:metrics.ol.epicgames.com	direct:epicgames:domain:epicgames.com
+blocked	geosite-tif.dat	category-ads	domain:metrics.yandex.net	direct:whitelist:domain:yandex.net
+blocked	geosite-tif.dat	category-ads	domain:mytop.live.vkvideo.ru	direct:whitelist:domain:vkvideo.ru
+blocked	geosite-tif.dat	category-ads	domain:nel.wb.ru	direct:whitelist:domain:wb.ru
+blocked	geosite-tif.dat	category-ads	domain:observability.x5.ru	direct:whitelist:domain:x5.ru
+blocked	geosite-tif.dat	category-ads	domain:offerwall.yandex.net	direct:whitelist:domain:yandex.net
+blocked	geosite-tif.dat	category-ads	domain:pixel.rambler.ru	direct:whitelist:domain:rambler.ru
+blocked	geosite-tif.dat	category-ads	domain:qwapi.com	direct:apple:domain:qwapi.com
+blocked	geosite-tif.dat	category-ads	domain:r0.mradx.net	direct:whitelist:domain:mradx.net
+blocked	geosite-tif.dat	category-ads	domain:radar.imgsmail.ru	direct:whitelist:domain:imgsmail.ru
+blocked	geosite-tif.dat	category-ads	domain:rcmjs.rambler.ru	direct:whitelist:domain:rambler.ru
+blocked	geosite-tif.dat	category-ads	domain:rebolyschool.iso.karelia.ru	direct:whitelist:domain:karelia.ru
+blocked	geosite-tif.dat	category-ads	domain:rtb.mts.ru	direct:whitelist:domain:mts.ru
+blocked	geosite-tif.dat	category-ads	domain:scounter.rambler.ru	direct:whitelist:domain:rambler.ru
+blocked	geosite-tif.dat	category-ads	domain:sgtm.kaspersky.com	direct:whitelist:domain:kaspersky.com
+blocked	geosite-tif.dat	category-ads	domain:sovetnik.market.yandex.ru	direct:whitelist:domain:yandex.ru
+blocked	geosite-tif.dat	category-ads	domain:ssp.rutube.ru	direct:whitelist:domain:rutube.ru
+blocked	geosite-tif.dat	category-ads	domain:ssp01.rambler.ru	direct:whitelist:domain:rambler.ru
+blocked	geosite-tif.dat	category-ads	domain:stat-r1.1internet.tv	direct:whitelist:domain:1internet.tv
+blocked	geosite-tif.dat	category-ads	domain:stat-r2.1internet.tv	direct:whitelist:domain:1internet.tv
+blocked	geosite-tif.dat	category-ads	domain:stat-r3.1internet.tv	direct:whitelist:domain:1internet.tv
+blocked	geosite-tif.dat	category-ads	domain:stat-r4.1internet.tv	direct:whitelist:domain:1internet.tv
+blocked	geosite-tif.dat	category-ads	domain:stat.api.2gis.ru	direct:whitelist:domain:2gis.ru
+blocked	geosite-tif.dat	category-ads	domain:stat.okko.tv	direct:whitelist:domain:okko.tv
+blocked	geosite-tif.dat	category-ads	domain:stat1.1internet.tv	direct:whitelist:domain:1internet.tv
+blocked	geosite-tif.dat	category-ads	domain:stat2.1internet.tv	direct:whitelist:domain:1internet.tv
+blocked	geosite-tif.dat	category-ads	domain:stat3.1internet.tv	direct:whitelist:domain:1internet.tv
+blocked	geosite-tif.dat	category-ads	domain:stat4.1internet.tv	direct:whitelist:domain:1internet.tv
+blocked	geosite-tif.dat	category-ads	domain:stat5.1internet.tv	direct:whitelist:domain:1internet.tv
+blocked	geosite-tif.dat	category-ads	domain:statchecker.yandex.ru	direct:whitelist:domain:yandex.ru
+blocked	geosite-tif.dat	category-ads	domain:static-mon.yandex.net	direct:whitelist:domain:yandex.net
+blocked	geosite-tif.dat	category-ads	domain:stats.vk-portal.net	direct:whitelist:domain:vk-portal.net
+blocked	geosite-tif.dat	category-ads	domain:sync.rambler.ru	direct:whitelist:domain:rambler.ru
+blocked	geosite-tif.dat	category-ads	domain:telemetry.domclick.ru	direct:whitelist:domain:domclick.ru
+blocked	geosite-tif.dat	category-ads	domain:telemetry.dzen.ru	direct:whitelist:domain:dzen.ru
+blocked	geosite-tif.dat	category-ads	domain:telemetry.jivo.ru	direct:whitelist:domain:jivo.ru
+blocked	geosite-tif.dat	category-ads	domain:telemetry.jivosite.com	direct:whitelist:domain:jivosite.com
+blocked	geosite-tif.dat	category-ads	domain:telemetry.music.yandex.net	direct:whitelist:domain:yandex.net
+blocked	geosite-tif.dat	category-ads	domain:top-fwz1.mail.ru	direct:whitelist:domain:mail.ru
+blocked	geosite-tif.dat	category-ads	domain:top.mail.ru	direct:whitelist:domain:mail.ru
+blocked	geosite-tif.dat	category-ads	domain:top100-images.rambler.ru	direct:whitelist:domain:rambler.ru
+blocked	geosite-tif.dat	category-ads	domain:top100.rambler.ru	direct:whitelist:domain:rambler.ru
+blocked	geosite-tif.dat	category-ads	domain:tracking.fortnite.com	direct:epicgames:domain:fortnite.com
+blocked	geosite-tif.dat	category-ads	domain:tracking.unrealengine.com	direct:epicgames:domain:unrealengine.com
+blocked	geosite-tif.dat	category-ads	domain:trafffgen.rambler.ru	direct:whitelist:domain:rambler.ru
+blocked	geosite-tif.dat	category-ads	domain:trk.pinterest.com	direct:pinterest:domain:pinterest.com
+blocked	geosite-tif.dat	category-ads	domain:trk2.pinterest.com	direct:pinterest:domain:pinterest.com
+blocked	geosite-tif.dat	category-ads	domain:tt.ubs.com	direct:category-ru:domain:ubs.com
+blocked	geosite-tif.dat	category-ads	domain:vk-analytics.ru	direct:whitelist:domain:vk-analytics.ru
+blocked	geosite-tif.dat	category-ads	domain:webvisor.com	direct:whitelist:domain:webvisor.com
+blocked	geosite-tif.dat	category-ads	domain:webvisor.org	direct:whitelist:domain:webvisor.org
+blocked	geosite-tif.dat	category-ads	domain:xray.mail.ru	direct:whitelist:domain:mail.ru
+blocked	geosite-tif.dat	category-ads	domain:yads.tech	direct:whitelist:domain:yads.tech
+blocked	geosite-tif.dat	category-ads	domain:yandexadexchange.net	direct:whitelist:domain:yandexadexchange.net
+blocked	geosite-tif.dat	category-ads	domain:yandexmetrica.com	direct:whitelist:domain:yandexmetrica.com
+blocked	geosite-tif.dat	loki-threats	domain:orakul.spb.ru	direct:whitelist:domain:spb.ru
+blocked	geosite-tif.dat	loki-threats	domain:zyreygfdhdh.website.yandexcloud.net	direct:whitelist:domain:yandexcloud.net
+blocked	geosite.dat	category-ads	domain:1l-hit.mail.ru	direct:whitelist:domain:mail.ru
+blocked	geosite.dat	category-ads	domain:ad.mail.ru	direct:whitelist:domain:mail.ru
+blocked	geosite.dat	category-ads	domain:adfox.yandex.ru	direct:whitelist:domain:yandex.ru
+blocked	geosite.dat	category-ads	domain:adfstat.yandex.ru	direct:whitelist:domain:yandex.ru
+blocked	geosite.dat	category-ads	domain:admetrica.ru	direct:whitelist:domain:admetrica.ru
+blocked	geosite.dat	category-ads	domain:ads-dev.pinterest.com	direct:pinterest:domain:pinterest.com
+blocked	geosite.dat	category-ads	domain:ads-media.wildberries.ru	direct:whitelist:domain:wildberries.ru
+blocked	geosite.dat	category-ads	domain:ads.adfox.ru	direct:whitelist:domain:adfox.ru
+blocked	geosite.dat	category-ads	domain:ads.edadeal.ru	direct:whitelist:domain:edadeal.ru
+blocked	geosite.dat	category-ads	domain:ads.ok.ru	direct:whitelist:domain:ok.ru
+blocked	geosite.dat	category-ads	domain:ads.twitch.tv	direct:twitch:domain:twitch.tv
+blocked	geosite.dat	category-ads	domain:ads.vk.com	direct:whitelist:domain:vk.com
+blocked	geosite.dat	category-ads	domain:ads.x5.ru	direct:whitelist:domain:x5.ru
+blocked	geosite.dat	category-ads	domain:adsdk.yandex.ru	direct:whitelist:domain:yandex.ru
+blocked	geosite.dat	category-ads	domain:adsrv.hh.ru	direct:whitelist:domain:hh.ru
+blocked	geosite.dat	category-ads	domain:advertising.yandex.ru	direct:whitelist:domain:yandex.ru
+blocked	geosite.dat	category-ads	domain:adx-drru.op.dbankcloud.ru	direct:whitelist:domain:dbankcloud.ru
+blocked	geosite.dat	category-ads	domain:alt-ad.mail.ru	direct:whitelist:domain:mail.ru
+blocked	geosite.dat	category-ads	domain:amc.yandex.ru	direct:whitelist:domain:yandex.ru
+blocked	geosite.dat	category-ads	domain:an.mail.ru	direct:whitelist:domain:mail.ru
+blocked	geosite.dat	category-ads	domain:an.yandex.ru	direct:whitelist:domain:yandex.ru
+blocked	geosite.dat	category-ads	domain:analytics.2gis.com	direct:whitelist:domain:2gis.com
+blocked	geosite.dat	category-ads	domain:analytics.developer.riotgames.com	direct:riot:domain:riotgames.com
+blocked	geosite.dat	category-ads	domain:analytics.dns-shop.ru	direct:whitelist:domain:dns-shop.ru
+blocked	geosite.dat	category-ads	domain:analytics.m7g.twitch.tv	direct:twitch:domain:twitch.tv
+blocked	geosite.dat	category-ads	domain:analytics.mobile.yandex.net	direct:whitelist:domain:yandex.net
+blocked	geosite.dat	category-ads	domain:analytics.tele2.ru	direct:whitelist:domain:tele2.ru
+blocked	geosite.dat	category-ads	domain:analytics.ubs.com	direct:category-ru:domain:ubs.com
+blocked	geosite.dat	category-ads	domain:analytics.vk.ru	direct:whitelist:domain:vk.ru
+blocked	geosite.dat	category-ads	domain:analytics.yandex.com.tr	direct:whitelist:domain:yandex.com.tr
+blocked	geosite.dat	category-ads	domain:analytics.yandex.ru	direct:whitelist:domain:yandex.ru
+blocked	geosite.dat	category-ads	domain:analyticstransfer.taxsee.com	direct:whitelist:domain:taxsee.com
+blocked	geosite.dat	category-ads	domain:api-an.tutu.ru	direct:whitelist:domain:tutu.ru
+blocked	geosite.dat	category-ads	domain:appmetrica.yandex.net	direct:whitelist:domain:yandex.net
+blocked	geosite.dat	category-ads	domain:appmetrica.yandex.ru	direct:whitelist:domain:yandex.ru
+blocked	geosite.dat	category-ads	domain:awaps.yandex.net	direct:whitelist:domain:yandex.net
+blocked	geosite.dat	category-ads	domain:awaps.yandex.ru	direct:whitelist:domain:yandex.ru
+blocked	geosite.dat	category-ads	domain:awsync.yandex.ru	direct:whitelist:domain:yandex.ru
+blocked	geosite.dat	category-ads	domain:banner.rbc.ru	direct:whitelist:domain:rbc.ru
+blocked	geosite.dat	category-ads	domain:banners-slb.mobile.yandex.net	direct:whitelist:domain:yandex.net
+blocked	geosite.dat	category-ads	domain:banners.adfox.ru	direct:whitelist:domain:adfox.ru
+blocked	geosite.dat	category-ads	domain:banners.mobile.yandex.net	direct:whitelist:domain:yandex.net
+blocked	geosite.dat	category-ads	domain:bs-metadsp.yandex.ru	direct:whitelist:domain:yandex.ru
+blocked	geosite.dat	category-ads	domain:bs.yandex.ru	direct:whitelist:domain:yandex.ru
+blocked	geosite.dat	category-ads	domain:cnt.rambler.ru	direct:whitelist:domain:rambler.ru
+blocked	geosite.dat	category-ads	domain:collect.ubs.com	direct:category-ru:domain:ubs.com
+blocked	geosite.dat	category-ads	domain:count.rbc.ru	direct:whitelist:domain:rbc.ru
+blocked	geosite.dat	category-ads	domain:counter.rambler.ru	direct:whitelist:domain:rambler.ru
+blocked	geosite.dat	category-ads	domain:countly.yandex.com.tr	direct:whitelist:domain:yandex.com.tr
+blocked	geosite.dat	category-ads	domain:cpa-elements.rambler.ru	direct:whitelist:domain:rambler.ru
+blocked	geosite.dat	category-ads	domain:csp.yandex.net	direct:whitelist:domain:yandex.net
+blocked	geosite.dat	category-ads	domain:ddacn6pr5v0tl.cloudfront.net	direct:twitch:domain:ddacn6pr5v0tl.cloudfront.net
+blocked	geosite.dat	category-ads	domain:dt.dbankcloud.ru	direct:whitelist:domain:dbankcloud.ru
+blocked	geosite.dat	category-ads	domain:easy-monetization.s3.yandex.net	direct:whitelist:domain:yandex.net
+blocked	geosite.dat	category-ads	domain:events-drru.op.dbankcloud.ru	direct:whitelist:domain:dbankcloud.ru
+blocked	geosite.dat	category-ads	domain:fuse.ubs.com	direct:category-ru:domain:ubs.com
+blocked	geosite.dat	category-ads	domain:html5-ads.vk-apps.com	direct:whitelist:domain:vk-apps.com
+blocked	geosite.dat	category-ads	domain:ingest.monium.yandex	direct:whitelist:domain:yandex
+blocked	geosite.dat	category-ads	domain:kraken.rambler.ru	direct:whitelist:domain:rambler.ru
+blocked	geosite.dat	category-ads	domain:log.pinterest.com	direct:pinterest:domain:pinterest.com
+blocked	geosite.dat	category-ads	domain:marketing.trvl.yandex.net	direct:whitelist:domain:yandex.net
+blocked	geosite.dat	category-ads	domain:matomo-new.x5.ru	direct:whitelist:domain:x5.ru
+blocked	geosite.dat	category-ads	domain:matomo.tutu.ru	direct:whitelist:domain:tutu.ru
+blocked	geosite.dat	category-ads	domain:mc.yandex.com	direct:whitelist:domain:yandex.com
+blocked	geosite.dat	category-ads	domain:mc.yandex.com.tr	direct:whitelist:domain:yandex.com.tr
+blocked	geosite.dat	category-ads	domain:mc.yandex.md	direct:whitelist:domain:yandex.md
+blocked	geosite.dat	category-ads	domain:mc.yandex.ru	direct:whitelist:domain:yandex.ru
+blocked	geosite.dat	category-ads	domain:media-advcycle.imgsmail.ru	direct:whitelist:domain:imgsmail.ru
+blocked	geosite.dat	category-ads	domain:media-stat.mail.ru	direct:whitelist:domain:mail.ru
+blocked	geosite.dat	category-ads	domain:mediator.imgsmail.ru	direct:whitelist:domain:imgsmail.ru
+blocked	geosite.dat	category-ads	domain:metr.yandex.com.tr	direct:whitelist:domain:yandex.com.tr
+blocked	geosite.dat	category-ads	domain:metrica.yandex.ru	direct:whitelist:domain:yandex.ru
+blocked	geosite.dat	category-ads	domain:metrics.ol.epicgames.com	direct:epicgames:domain:epicgames.com
+blocked	geosite.dat	category-ads	domain:metrics.yandex.net	direct:whitelist:domain:yandex.net
+blocked	geosite.dat	category-ads	domain:mytop.live.vkvideo.ru	direct:whitelist:domain:vkvideo.ru
+blocked	geosite.dat	category-ads	domain:nel.wb.ru	direct:whitelist:domain:wb.ru
+blocked	geosite.dat	category-ads	domain:observability.x5.ru	direct:whitelist:domain:x5.ru
+blocked	geosite.dat	category-ads	domain:offerwall.yandex.net	direct:whitelist:domain:yandex.net
+blocked	geosite.dat	category-ads	domain:pixel.rambler.ru	direct:whitelist:domain:rambler.ru
+blocked	geosite.dat	category-ads	domain:qwapi.com	direct:apple:domain:qwapi.com
+blocked	geosite.dat	category-ads	domain:r0.mradx.net	direct:whitelist:domain:mradx.net
+blocked	geosite.dat	category-ads	domain:radar.imgsmail.ru	direct:whitelist:domain:imgsmail.ru
+blocked	geosite.dat	category-ads	domain:rcmjs.rambler.ru	direct:whitelist:domain:rambler.ru
+blocked	geosite.dat	category-ads	domain:rebolyschool.iso.karelia.ru	direct:whitelist:domain:karelia.ru
+blocked	geosite.dat	category-ads	domain:rtb.mts.ru	direct:whitelist:domain:mts.ru
+blocked	geosite.dat	category-ads	domain:scounter.rambler.ru	direct:whitelist:domain:rambler.ru
+blocked	geosite.dat	category-ads	domain:sgtm.kaspersky.com	direct:whitelist:domain:kaspersky.com
+blocked	geosite.dat	category-ads	domain:sovetnik.market.yandex.ru	direct:whitelist:domain:yandex.ru
+blocked	geosite.dat	category-ads	domain:ssp.rutube.ru	direct:whitelist:domain:rutube.ru
+blocked	geosite.dat	category-ads	domain:ssp01.rambler.ru	direct:whitelist:domain:rambler.ru
+blocked	geosite.dat	category-ads	domain:stat-r1.1internet.tv	direct:whitelist:domain:1internet.tv
+blocked	geosite.dat	category-ads	domain:stat-r2.1internet.tv	direct:whitelist:domain:1internet.tv
+blocked	geosite.dat	category-ads	domain:stat-r3.1internet.tv	direct:whitelist:domain:1internet.tv
+blocked	geosite.dat	category-ads	domain:stat-r4.1internet.tv	direct:whitelist:domain:1internet.tv
+blocked	geosite.dat	category-ads	domain:stat.api.2gis.ru	direct:whitelist:domain:2gis.ru
+blocked	geosite.dat	category-ads	domain:stat.okko.tv	direct:whitelist:domain:okko.tv
+blocked	geosite.dat	category-ads	domain:stat1.1internet.tv	direct:whitelist:domain:1internet.tv
+blocked	geosite.dat	category-ads	domain:stat2.1internet.tv	direct:whitelist:domain:1internet.tv
+blocked	geosite.dat	category-ads	domain:stat3.1internet.tv	direct:whitelist:domain:1internet.tv
+blocked	geosite.dat	category-ads	domain:stat4.1internet.tv	direct:whitelist:domain:1internet.tv
+blocked	geosite.dat	category-ads	domain:stat5.1internet.tv	direct:whitelist:domain:1internet.tv
+blocked	geosite.dat	category-ads	domain:statchecker.yandex.ru	direct:whitelist:domain:yandex.ru
+blocked	geosite.dat	category-ads	domain:static-mon.yandex.net	direct:whitelist:domain:yandex.net
+blocked	geosite.dat	category-ads	domain:stats.vk-portal.net	direct:whitelist:domain:vk-portal.net
+blocked	geosite.dat	category-ads	domain:sync.rambler.ru	direct:whitelist:domain:rambler.ru
+blocked	geosite.dat	category-ads	domain:telemetry.domclick.ru	direct:whitelist:domain:domclick.ru
+blocked	geosite.dat	category-ads	domain:telemetry.dzen.ru	direct:whitelist:domain:dzen.ru
+blocked	geosite.dat	category-ads	domain:telemetry.jivo.ru	direct:whitelist:domain:jivo.ru
+blocked	geosite.dat	category-ads	domain:telemetry.jivosite.com	direct:whitelist:domain:jivosite.com
+blocked	geosite.dat	category-ads	domain:telemetry.music.yandex.net	direct:whitelist:domain:yandex.net
+blocked	geosite.dat	category-ads	domain:top-fwz1.mail.ru	direct:whitelist:domain:mail.ru
+blocked	geosite.dat	category-ads	domain:top.mail.ru	direct:whitelist:domain:mail.ru
+blocked	geosite.dat	category-ads	domain:top100-images.rambler.ru	direct:whitelist:domain:rambler.ru
+blocked	geosite.dat	category-ads	domain:top100.rambler.ru	direct:whitelist:domain:rambler.ru
+blocked	geosite.dat	category-ads	domain:tracking.fortnite.com	direct:epicgames:domain:fortnite.com
+blocked	geosite.dat	category-ads	domain:tracking.unrealengine.com	direct:epicgames:domain:unrealengine.com
+blocked	geosite.dat	category-ads	domain:trafffgen.rambler.ru	direct:whitelist:domain:rambler.ru
+blocked	geosite.dat	category-ads	domain:trk.pinterest.com	direct:pinterest:domain:pinterest.com
+blocked	geosite.dat	category-ads	domain:trk2.pinterest.com	direct:pinterest:domain:pinterest.com
+blocked	geosite.dat	category-ads	domain:tt.ubs.com	direct:category-ru:domain:ubs.com
+blocked	geosite.dat	category-ads	domain:vk-analytics.ru	direct:whitelist:domain:vk-analytics.ru
+blocked	geosite.dat	category-ads	domain:webvisor.com	direct:whitelist:domain:webvisor.com
+blocked	geosite.dat	category-ads	domain:webvisor.org	direct:whitelist:domain:webvisor.org
+blocked	geosite.dat	category-ads	domain:xray.mail.ru	direct:whitelist:domain:mail.ru
+blocked	geosite.dat	category-ads	domain:yads.tech	direct:whitelist:domain:yads.tech
+blocked	geosite.dat	category-ads	domain:yandexadexchange.net	direct:whitelist:domain:yandexadexchange.net
+blocked	geosite.dat	category-ads	domain:yandexmetrica.com	direct:whitelist:domain:yandexmetrica.com
+allowlisted	hagezi-light	domain:a.mts.ru	allowlist:full:a.mts.ru
+allowlisted	hagezi-light	domain:a.rutube.ru	allowlist:full:a.rutube.ru
+allowlisted	hagezi-light	domain:a.wb.ru	allowlist:full:a.wb.ru
+allowlisted	hagezi-light	domain:abt.s3.yandex.net	allowlist:full:abt.s3.yandex.net
+allowlisted	hagezi-light	domain:ac.avito.ru	allowlist:full:ac.avito.ru
+allowlisted	hagezi-light	domain:acollector.wb.ru	allowlist:full:acollector.wb.ru
+allowlisted	hagezi-light	domain:api-x.tutu.ru	allowlist:full:api-x.tutu.ru
+allowlisted	hagezi-light	domain:b2.mail.ru	allowlist:full:b2.mail.ru
+allowlisted	hagezi-light	domain:browser-updater.yandex.net	allowlist:full:browser-updater.yandex.net
+allowlisted	hagezi-light	domain:chronos.vl.ru	allowlist:full:chronos.vl.ru
+allowlisted	hagezi-light	domain:clck.dzen.ru	allowlist:full:clck.dzen.ru
+allowlisted	hagezi-light	domain:clck.yandex.com	allowlist:full:clck.yandex.com
+allowlisted	hagezi-light	domain:clckdm.domclick.ru	allowlist:full:clckdm.domclick.ru
+allowlisted	hagezi-light	domain:code.jivosite.com	allowlist:full:code.jivosite.com
+allowlisted	hagezi-light	domain:cpa.hh.ru	allowlist:full:cpa.hh.ru
+allowlisted	hagezi-light	domain:cs.avito.ru	allowlist:full:cs.avito.ru
+allowlisted	hagezi-light	domain:events.plus.yandex.net	allowlist:full:events.plus.yandex.net
+allowlisted	hagezi-light	domain:extmaps-api.yandex.net	allowlist:full:extmaps-api.yandex.net
+allowlisted	hagezi-light	domain:fcpe.beeline.ru	allowlist:full:fcpe.beeline.ru
+allowlisted	hagezi-light	domain:feeds.kommersant.ru	allowlist:full:feeds.kommersant.ru
+allowlisted	hagezi-light	domain:goya.rutube.ru	allowlist:full:goya.rutube.ru
+allowlisted	hagezi-light	domain:journal-bt.wildberries.ru	allowlist:full:journal-bt.wildberries.ru
+allowlisted	hagezi-light	domain:log.rutube.ru	allowlist:full:log.rutube.ru
+allowlisted	hagezi-light	domain:log.strm.yandex.ru	allowlist:full:log.strm.yandex.ru
+allowlisted	hagezi-light	domain:market-click-baobab.yandex.ru	allowlist:full:market-click-baobab.yandex.ru
+allowlisted	hagezi-light	domain:metrics-flow.key.rt.ru	allowlist:full:metrics-flow.key.rt.ru
+allowlisted	hagezi-light	domain:metrics.alfabank.ru	allowlist:full:metrics.alfabank.ru
+allowlisted	hagezi-light	domain:metrics.gbo.gazprombank.ru	allowlist:full:metrics.gbo.gazprombank.ru
+allowlisted	hagezi-light	domain:metrics.obs.mts.ru	allowlist:full:metrics.obs.mts.ru
+allowlisted	hagezi-light	domain:mon.avito.ru	allowlist:full:mon.avito.ru
+allowlisted	hagezi-light	domain:ms.dzen.ru	allowlist:full:ms.dzen.ru
+allowlisted	hagezi-light	domain:ms.vk.com	allowlist:full:ms.vk.com
+allowlisted	hagezi-light	domain:ms.vk.ru	allowlist:full:ms.vk.ru
+allowlisted	hagezi-light	domain:pixel-frontend.avito.ru	allowlist:full:pixel-frontend.avito.ru
+allowlisted	hagezi-light	domain:player-metrics.kinescope.io	allowlist:full:player-metrics.kinescope.io
+allowlisted	hagezi-light	domain:r.rbc.ru	allowlist:full:r.rbc.ru
+allowlisted	hagezi-light	domain:rs.mail.ru	allowlist:full:rs.mail.ru
+allowlisted	hagezi-light	domain:s1.bss.2gis.com	allowlist:full:s1.bss.2gis.com
+allowlisted	hagezi-light	domain:seo-service.domclick.ru	allowlist:full:seo-service.domclick.ru
+allowlisted	hagezi-light	domain:stats.avito.ru	allowlist:full:stats.avito.ru
+allowlisted	hagezi-light	domain:uaas.yandex.ru	allowlist:full:uaas.yandex.ru
+allowlisted	hagezi-light	domain:yast.rutube.ru	allowlist:full:yast.rutube.ru
+allowlisted	hagezi-tif-mini	domain:5g.in	allowlist:full:5g.in
+allowlisted	hagezi-tif-mini	domain:6g.in	allowlist:full:6g.in
+allowlisted	hagezi-tif-mini	domain:firm.in	allowlist:full:firm.in
