@@ -1,0 +1,159 @@
+{
+  "base": {
+    "name": "hydraponique/roscomvpn-geosite 202610120948",
+    "sha256": "95f15c43e6f3356c51e14a444bc9d99a5e4810640070089b7ba46b31d6cdf001",
+    "url": "https://cdn.jsdelivr.net/gh/hydraponique/roscomvpn-geosite@202610120948/release/geosite.dat"
+  },
+  "campaigns": {
+    "hosts": 20,
+    "sha256": "29c2b3abd2694b475de0bb07482b694c255fd972bd77b8f7d9fae7b65243e66a"
+  },
+  "diff": {
+    "geosite-tif.dat": {
+      "category-ads": {
+        "added": 1969,
+        "previous": 101761,
+        "removed": 1479
+      },
+      "loki-threats": {
+        "added": 4311,
+        "previous": 130411,
+        "removed": 4961
+      }
+    },
+    "geosite.dat": {
+      "category-ads": {
+        "added": 1969,
+        "previous": 101761,
+        "removed": 1479
+      }
+    }
+  },
+  "direct_lists": {
+    "allowlisted": 46,
+    "blocked": {
+      "geosite-tif.dat": 151,
+      "geosite.dat": 151
+    },
+    "missing_tags": [],
+    "rules": 1122
+  },
+  "exclusions": {
+    "allowlist_sha256": "7e4ca5bff0bfdf21681ce099e23712f13e9be10cebcbdb60f674b471426d79a7",
+    "protected_sha256": "2ed82f737e0d1f08d916b07fa005460cef58d6640f246f3482117bf1f5131fed",
+    "removed": 101,
+    "routeorder_direct_selectors": 97
+  },
+  "files": {
+    "GPL-3.0.txt": {
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    "diff.txt": {
+      "bytes": 911364,
+      "sha256": "6eb54fa94b6687e7540c9f70821cdc0fb8f8514d0601718034730d8f56ccf526"
+    },
+    "direct.txt": {
+      "bytes": 32333,
+      "sha256": "947fb91dfd6fedf4d94a7ea1214a4d7cb938707c8b214d213447702f4a37447a"
+    },
+    "exclusions.txt": {
+      "bytes": 7214,
+      "sha256": "bab0de2895c2ce04ac983bbaaa36d62de280acfdacb0dcebde24bf17d315e264"
+    },
+    "geosite-tif.dat": {
+      "bytes": 5704786,
+      "sha256": "14d6684df0dfd9386b754ef0affdfcc9d1987cd5677bc662e115d6d1d39f03d5"
+    },
+    "geosite.dat": {
+      "bytes": 2677387,
+      "sha256": "2846d15abd59993f4542ac1d3aeeea14513182cff191533931b6fca818e86d9e"
+    },
+    "roscomvpn-geosite-LICENSE.txt": {
+      "bytes": 1067,
+      "sha256": "b9d84a22870d3f21c91a4c6e410c9cc51d00902f5233ad0c84011479244bf7d2"
+    },
+    "sources.tar.gz": {
+      "bytes": 1632419,
+      "sha256": "214c86e8cea5fecf266c29e50f8790dfda17c758023bef1a099af7a6dc53895c"
+    }
+  },
+  "format": 2,
+  "never_block": {
+    "names": 266,
+    "sha256": "7ee713b66a1f8430f3ba7420ed5b84e348451895bcfe408d108c93ab0468a320"
+  },
+  "outputs": {
+    "geosite-tif.dat": {
+      "bytes": 5704786,
+      "sha256": "14d6684df0dfd9386b754ef0affdfcc9d1987cd5677bc662e115d6d1d39f03d5",
+      "tags": {
+        "category-ads": {
+          "base_entries": 2,
+          "domain": 102230,
+          "full": 19,
+          "sources": [
+            "hagezi-light",
+            "campaigns"
+          ]
+        },
+        "loki-threats": {
+          "domain": 129745,
+          "full": 16,
+          "sources": [
+            "hagezi-tif-mini",
+            "campaigns"
+          ]
+        }
+      }
+    },
+    "geosite.dat": {
+      "bytes": 2677387,
+      "sha256": "2846d15abd59993f4542ac1d3aeeea14513182cff191533931b6fca818e86d9e",
+      "tags": {
+        "category-ads": {
+          "base_entries": 2,
+          "domain": 102230,
+          "full": 19,
+          "sources": [
+            "hagezi-light",
+            "campaigns"
+          ]
+        }
+      }
+    }
+  },
+  "private_suffix_entries": {
+    "geosite-tif.dat": {
+      "category-ads": 4,
+      "loki-threats": 64
+    },
+    "geosite.dat": {
+      "category-ads": 4
+    }
+  },
+  "public_suffix_list": {
+    "sha256": "8f457a7bd9e14ea194cc77cab569a37508efbeca6e29736dca85ce881f70dee2",
+    "url": "https://raw.githubusercontent.com/publicsuffix/list/adbe358022d5d7024cbdfbbaa3c5e3f2ceac834c/public_suffix_list.dat"
+  },
+  "sources": {
+    "hagezi-light": {
+      "bytes": 2100502,
+      "commit": "22d13df35cf650f947a26eeb7ffd62a26185a2d1",
+      "entries": 102330,
+      "invalid_lines": [],
+      "sha256": "0e89f0fec88b6e0a34922261082df2f1dc09d9a52b76f2d78933392e6f77cd3d",
+      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/22d13df35cf650f947a26eeb7ffd62a26185a2d1/wildcard/light-onlydomains.txt",
+      "version": "2027.0102.0751.57"
+    },
+    "hagezi-tif-mini": {
+      "bytes": 2378948,
+      "commit": "22d13df35cf650f947a26eeb7ffd62a26185a2d1",
+      "entries": 129748,
+      "invalid_lines": [],
+      "sha256": "1026e9d72c6518ebbf9f135a3f97299c9c4b9f44d21e427bf484e0b85ede3cfa",
+      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/22d13df35cf650f947a26eeb7ffd62a26185a2d1/wildcard/tif.mini-onlydomains.txt",
+      "version": "2027.0102.0745.34"
+    }
+  }
+}
